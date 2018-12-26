@@ -1,4 +1,5 @@
-### Formatting 
+### Formatting
+
 Copied from https://cadence.gq/about/api
 
 ```
@@ -21,7 +22,10 @@ Copied from https://cadence.gq/about/api
       "204" indicates HTTP 204 No Response, and a successful operation.
 ```
 
+For all requests have a JSON body, `Content-Type: application/json` MUST be set.
+
 ### Supplementary
+
 ```
 - GET /api/stats
     R JSON
@@ -44,6 +48,9 @@ Copied from https://cadence.gq/about/api
 ```
 
 ### Main flow
+
+See [Main flow](https://github.com/omarroth/archive/wiki/Main-flow) for more information.
+
 ```
 - POST /api/workers/create
     R JSON
@@ -51,7 +58,7 @@ Copied from https://cadence.gq/about/api
         R s3_url : String
 
     Creates a new worker.
-    The client SHOULD remember the worker_id, as the number of workers 
+    The client SHOULD remember the worker_id, as the number of workers
     that can be created from a given IP is limited.
 
 - POST /api/batches
