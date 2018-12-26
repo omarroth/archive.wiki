@@ -1,4 +1,5 @@
 When sending an invalid request, the server will return one of the following errors in this format:
+
 ```javascript
 {
   "error": "ERROR"
@@ -6,7 +7,6 @@ When sending an invalid request, the server will return one of the following err
   // Any extra data...
 }
 ```
-
 
 ```
 1 : Too many workers for IP
@@ -20,6 +20,7 @@ When sending an invalid request, the server will return one of the following err
 ```
 
 When sending an error containing `batch_id` the server will include the `batch_id` as an extra param, example:
+
 ```javascript
 {
   "error": "Worker must commit aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
